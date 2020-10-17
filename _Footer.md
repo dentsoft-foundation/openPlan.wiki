@@ -1,0 +1,1 @@
+![](https://dentsoft.foundation/wp-content/uploads/2020/10/openPlan-logo.jpg)
